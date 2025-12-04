@@ -185,6 +185,7 @@ body{
 }
 
 .client-section{
+    margin-top: -100px;
     border-bottom: 1px solid black;
     padding: 50px;
 }
@@ -274,7 +275,7 @@ body{
 }
 
 .quote{
-    margin: 137px 50px 181px;
+    /* margin: 137px 50px 181px; */
     text-align: center;
     align-items: center;
 }
@@ -285,6 +286,11 @@ body{
     color: white;
     font-family: sans-serif;
     border-radius: 15px;
+    transition: .6s ease-in-out;
+}
+
+.quote-btn:hover{
+    background-color: #5aa7e6;
 }
 
 .about-section{
@@ -319,6 +325,11 @@ body{
     border-radius: 10px;
     background-color: #1f6fb0;
     color: white;
+    transition: .6s ease-in-out;
+}
+
+.about-left button:hover{
+    background-color: #5aa7e6;
 }
 
 
@@ -709,7 +720,7 @@ body{
     gap: 40px;
     font-size: 25px;
     color: #1f6fb0;
-    margin-bottom: 91px;
+    margin-bottom: 20px;
 }
 
 .contact{
